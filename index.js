@@ -6,10 +6,10 @@ const app = express();
 const port = 3000;
 
 const db = new pg.Client({
-  user: "postgres",
+  user: "",
   host: "localhost",
   database: "Permalist",
-  password: "Wilczur123!",
+  password: "",
   port: 5432,
 });
 
